@@ -1,0 +1,11 @@
+model,k0_basis,k0_mean,k30_mean,delta,ci_lo,ci_hi,dz,W,p
+EA EEGNet,k=0 = mean of 3 seeds (paper),68.5714,69.4603,0.8889,-0.5931,2.3704,0.113,1789.0,0.2978
+EA EEGNet,k=0 = seed 0 only (matched),68.9524,69.4603,0.5079,-0.8254,1.8413,0.0743,634.5,0.3482
+raw EEGNet,k=0 = mean of 3 seeds (paper),65.3757,69.0159,3.6402,1.6085,5.6296,0.3436,1286.5,0.0009
+raw EEGNet,k=0 = seed 0 only (matched),66.2857,69.0159,2.7302,0.8254,4.6349,0.2722,747.5,0.0141
+EA ShallowConvNet,k=0 = mean of 3 seeds (paper),67.5767,70.1587,2.582,0.8042,4.3598,0.2791,1798.0,0.0084
+EA ShallowConvNet,k=0 = seed 0 only (matched),67.2381,70.1587,2.9206,1.2698,4.5079,0.3428,776.5,0.0014
+raw ShallowConvNet,k=0 = mean of 3 seeds (paper),61.3968,62.7302,1.3333,-1.0159,3.7672,0.1083,2215.5,0.3649
+raw ShallowConvNet,k=0 = seed 0 only (matched),61.8413,62.7302,0.8889,-1.7778,3.4921,0.0656,1313.0,0.4365
+EA+EEGNet − EA+CSP (LR),3-seed,,,0.0635,-2.3286,2.455,0.0052,2315.5,0.8262
+EA+EEGNet − EA+CSP (LR),seed-0,,,0.4444,-2.1587,3.1111,0.031,1662.0,0.5827
