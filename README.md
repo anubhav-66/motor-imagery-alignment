@@ -1,6 +1,6 @@
-# Reducing Calibration in Motor-Imagery BCIs: A Controlled Comparison of
-# Source-Subject Pretraining, Euclidean Alignment, Labeled Trials and an EEG Foundation
-# Model
+<h1>Reducing Calibration in Motor-Imagery BCIs: A Controlled Comparison of
+Source-Subject Pretraining, Euclidean Alignment, Labeled Trials and an EEG Foundation
+Model</h1>
 
 Code and per-subject results for the paper
 **"Alignment, Not Architecture: A Controlled Comparison of Pretraining,
