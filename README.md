@@ -1,4 +1,6 @@
-# Alignment, Not Architecture: cross-subject motor-imagery decoding
+# Reducing Calibration in Motor-Imagery BCIs: A Controlled Comparison of
+# Source-Subject Pretraining, Euclidean Alignment, Labeled Trials and an EEG Foundation
+# Model
 
 Code and per-subject results for the paper
 **"Alignment, Not Architecture: A Controlled Comparison of Pretraining,
