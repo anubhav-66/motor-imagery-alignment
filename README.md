@@ -6,7 +6,7 @@ Code and per-subject results for the paper
 **"Alignment, Not Architecture: A Controlled Comparison of Pretraining,
 Euclidean Alignment, Calibration Data and a Foundation Model for
 Cross-Subject Motor-Imagery Decoding"**
-(A. Bhattacharjee, N. Deb; manuscript under review).
+(A. Bhattacharjee, N. Deb;).
 
 We compare pretraining on other subjects, label-free Euclidean alignment (EA),
 a few labeled trials and a 5M-parameter EEG foundation model (CBraMod) on 105
